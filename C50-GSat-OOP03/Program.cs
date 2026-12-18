@@ -14,6 +14,17 @@
             //-Dynamic Binding: The method to be executed is determined at runtime depending on the actual object type.
             #endregion
 
+            #region P01 Q2
+            //Q2 Sealed Classes and Methods
+            //a)  What is the purpose of the sealed keyword when applied to a class? 
+            //- The sealed keyword prevents other classes from inheriting from that class.
+            //b)  What is the difference between a sealed class and a sealed method?
+            //- Sealed Class: Prevents inheritance from the entire class.
+            // -Sealed Method: Prevents further overriding of a specific overridden method.
+            //c)  Can a sealed method be overridden? Why?
+            //- No, a sealed method cannot be overridden again because it prevents further overriding in derived classes.
+            #endregion
+
         }
     }
 }
